@@ -32,9 +32,9 @@
       "checkedAt": "2026-10-23T16:21:01.834Z"
     },
     "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open": {
-      "stamp": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open|2027-09-30T04:00:00.000Z|Service To Provide Pumping, Removing of Grease fro...",
+      "stamp": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open|2031-07-31T20:00:00.000Z|ARCHITECTURE/ENGINEERING PROFESSIONAL SERVICES FOR...",
       "rom": "",
-      "checkedAt": "2026-12-04T17:54:36.363Z"
+      "checkedAt": "2026-12-05T17:56:27.030Z"
     },
     "https://evp.nc.gov/solicitations/details/?id=7691309f-78a5-f111-b8de-001dd803db57": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=7691309f-78a5-f111-b8de-001dd803db57|2026-12-08T18:00:00.000Z|Health Care Education Building- New Construction",
@@ -121,20 +121,10 @@
       "rom": "",
       "checkedAt": "2026-10-31T15:21:42.708Z"
     },
-    "https://evp.nc.gov/solicitations/details/?id=22232886-e9d6-f111-a05c-001dd80db495": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=22232886-e9d6-f111-a05c-001dd80db495|2026-12-04T20:00:00.000Z|North Carolina State Bureau of Investigation",
-      "rom": "",
-      "checkedAt": "2026-11-02T19:30:47.393Z"
-    },
     "https://evp.nc.gov/solicitations/details/?id=46fea6e3-ced6-f111-a05a-001dd80fedb8": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=46fea6e3-ced6-f111-a05a-001dd80fedb8|2027-01-12T18:00:00.000Z|North Carolina Department of Natural and Cultural Resources",
       "rom": "",
       "checkedAt": "2026-11-02T19:30:47.393Z"
-    },
-    "https://evp.nc.gov/solicitations/details/?id=e02ed2a6-7bd7-f111-a05c-001dd803db57": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=e02ed2a6-7bd7-f111-a05c-001dd803db57|2026-12-04T21:00:00.000Z|RFI - NCDMS Watershed Plan Updates - Cape Fear 03030004",
-      "rom": "",
-      "checkedAt": "2026-11-03T17:04:55.450Z"
     },
     "https://evp.nc.gov/solicitations/details/?id=d580d51d-99d7-f111-a05a-001dd80fedb8": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=d580d51d-99d7-f111-a05a-001dd80fedb8|2026-12-15T15:00:00.000Z|GoRaleigh Trench Drain Construction",
@@ -146,18 +136,8 @@
       "rom": "",
       "checkedAt": "2026-11-03T17:04:55.450Z"
     },
-    "https://evp.nc.gov/solicitations/details/?id=c8ef62e3-7bd7-f111-a05c-001dd803db57": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=c8ef62e3-7bd7-f111-a05c-001dd803db57|2026-12-04T21:00:00.000Z|RFI - NCDMS Watershed Plan Updates - Tar Pamlico 03020103 Service Area",
-      "rom": "",
-      "checkedAt": "2026-11-03T17:04:55.450Z"
-    },
     "https://evp.nc.gov/solicitations/details/?id=a4822b9d-62d8-f111-a05c-001dd80bcb64": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=a4822b9d-62d8-f111-a05c-001dd80bcb64|2026-12-17T19:00:00.000Z|Construction of Equipment Shed at M5",
-      "rom": "",
-      "checkedAt": "2026-11-04T17:15:07.750Z"
-    },
-    "https://evp.nc.gov/solicitations/details/?id=e209e0f0-6bd8-f111-a05c-001dd80bcb64": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=e209e0f0-6bd8-f111-a05c-001dd80bcb64|2026-12-04T18:00:00.000Z|4487-0021 Beaufort County Elevations",
       "rom": "",
       "checkedAt": "2026-11-04T17:15:07.750Z"
     },
@@ -165,16 +145,6 @@
       "stamp": "https://evp.nc.gov/solicitations/details/?id=19d88639-d3d7-f111-a05c-001dd80d92a5|2026-12-07T19:00:00.000Z|Request for Qualifications for Progressive Design-Build Services for I-85 Center Pump Station and Sewer Extension",
       "rom": "",
       "checkedAt": "2026-11-04T17:15:07.750Z"
-    },
-    "https://evp.nc.gov/solicitations/details/?id=4a64b15a-fbd9-f111-a05c-001dd80db495": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=4a64b15a-fbd9-f111-a05c-001dd80db495|2026-12-04T18:00:00.000Z|Mecklenburg County Transportation Barrier Study",
-      "rom": "",
-      "checkedAt": "2026-11-06T16:48:35.218Z"
-    },
-    "https://evp.nc.gov/solicitations/details/?id=3aad598c-95d8-f111-a05a-001dd80072e8": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=3aad598c-95d8-f111-a05a-001dd80072e8|2026-12-04T20:00:00.000Z|Solar and Battery Feasibility Study",
-      "rom": "",
-      "checkedAt": "2026-11-06T16:48:35.218Z"
     },
     "https://evp.nc.gov/solicitations/details/?id=96edb2d5-2ad9-f111-a05a-001dd80072e8": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=96edb2d5-2ad9-f111-a05a-001dd80072e8|2026-12-21T18:00:00.000Z|RFP 07-2025-IT011 Program Broker and Administrator for Voluntary Supplemental Benefits for NC Retirees and Benefit Recipients",
@@ -216,18 +186,8 @@
       "rom": "",
       "checkedAt": "2026-11-08T16:01:13.661Z"
     },
-    "https://evp.nc.gov/solicitations/details/?id=af5a9236-6cdc-f111-84ea-001dd80bcb64": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=af5a9236-6cdc-f111-84ea-001dd80bcb64|2026-12-04T19:00:00.000Z|REFRIGERATED BEER TAP TRAILER",
-      "rom": "",
-      "checkedAt": "2026-11-09T19:49:32.078Z"
-    },
     "https://evp.nc.gov/solicitations/details/?id=e7037d0b-56dc-f111-84ea-001dd8084fd9": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=e7037d0b-56dc-f111-84ea-001dd8084fd9|2026-12-09T20:00:00.000Z|North Carolina School for the Deaf",
-      "rom": "",
-      "checkedAt": "2026-11-09T19:49:32.078Z"
-    },
-    "https://evp.nc.gov/solicitations/details/?id=7ed29b54-6cdc-f111-84ea-001dd80bcb64": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=7ed29b54-6cdc-f111-84ea-001dd80bcb64|2026-12-04T20:00:00.000Z|Request for Qualifications for On-Call Professional Engineering Services",
       "rom": "",
       "checkedAt": "2026-11-09T19:49:32.078Z"
     },
@@ -306,11 +266,6 @@
       "rom": "",
       "checkedAt": "2026-11-11T17:08:16.309Z"
     },
-    "https://evp.nc.gov/solicitations/details/?id=32f03ef9-29dd-f111-84ea-001dd80bcb64": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=32f03ef9-29dd-f111-84ea-001dd80bcb64|2026-12-04T21:00:00.000Z|Fayetteville State University",
-      "rom": "",
-      "checkedAt": "2026-11-11T17:08:16.309Z"
-    },
     "https://evp.nc.gov/solicitations/details/?id=af49ddcf-3fdd-f111-84ea-001dd80d92a5": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=af49ddcf-3fdd-f111-84ea-001dd80d92a5|2026-12-07T16:00:00.000Z|Landscaping and Grounds Maintenance Services",
       "rom": "",
@@ -362,11 +317,6 @@
       "rom": "",
       "checkedAt": "2026-11-13T17:16:06.216Z"
     },
-    "https://evp.nc.gov/solicitations/details/?id=878af3ad-6bdf-f111-84e8-001dd80072e8": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=878af3ad-6bdf-f111-84e8-001dd80072e8|2026-12-04T18:00:00.000Z|Bid 104-26DS Warehouse Office Supplies",
-      "rom": "",
-      "checkedAt": "2026-11-13T17:16:06.216Z"
-    },
     "https://www.westernvawater.org/Home/Components/RFP/RFP/969/233": {
       "stamp": "https://www.westernvawater.org/Home/Components/RFP/RFP/969/233|2026-12-15T13:59:00.000Z|Western Virginia Water Authority opportunity",
       "rom": "",
@@ -394,9 +344,9 @@
       "checkedAt": "2026-11-13T17:16:06.216Z"
     },
     "https://comptroller.aem.tn.extglb.tn.gov/generalservices/stream/stream/contractors/construction-bid-list.html": {
-      "stamp": "https://comptroller.aem.tn.extglb.tn.gov/generalservices/stream/stream/contractors/construction-bid-list.html|2026-12-10T14:00:00.000Z|Green McAdoo Gym Floor Replacement",
+      "stamp": "https://comptroller.aem.tn.extglb.tn.gov/generalservices/stream/stream/contractors/construction-bid-list.html|2026-12-17T14:00:00.000Z|New Welcome Center",
       "rom": "",
-      "checkedAt": "2026-12-04T17:54:36.363Z",
+      "checkedAt": "2026-12-05T17:56:27.030Z",
       "error": "fetch failed"
     },
     "https://emma.maryland.gov/page.aspx/en/bpm/process_manage_extranet/93969": {
@@ -429,5 +379,5 @@
       "error": "HTTP 403"
     }
   },
-  "generatedAt": "2026-12-04T17:54:36.363Z"
+  "generatedAt": "2026-12-05T17:56:27.030Z"
 }
