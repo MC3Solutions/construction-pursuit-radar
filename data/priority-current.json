@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:56:29.175Z",
+  "generatedAt": "2026-12-06T17:51:09.960Z",
   "records": [
     {
       "source": "EVA",
@@ -663,7 +663,7 @@
       "c": "Water Authority Construction",
       "p": "2026-11-10T07:00:00.000Z",
       "d": "2026-12-08T15:00:00.000Z",
-      "u": "2026-12-05T17:55:18.734Z",
+      "u": "2026-12-06T17:49:52.721Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -671,7 +671,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/965/233",
       "rom": "",
       "firstSeen": "2026-11-13T17:10:27.516Z",
-      "lastSeen": "2026-12-05T17:55:18.734Z",
+      "lastSeen": "2026-12-06T17:49:52.721Z",
       "change": "ACTIVE"
     },
     {
@@ -2560,7 +2560,7 @@
       "c": "Water Authority Construction",
       "p": "2026-11-13T08:11:00.000Z",
       "d": "2026-12-15T13:59:00.000Z",
-      "u": "2026-12-05T17:55:18.734Z",
+      "u": "2026-12-06T17:49:52.721Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -2568,7 +2568,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/969/233",
       "rom": "",
       "firstSeen": "2026-11-13T17:10:27.516Z",
-      "lastSeen": "2026-12-05T17:55:18.734Z",
+      "lastSeen": "2026-12-06T17:49:52.721Z",
       "change": "ACTIVE"
     },
     {
@@ -4078,7 +4078,7 @@
       "c": "Water Authority Construction",
       "p": "2026-12-03T11:31:00.000Z",
       "d": "2026-12-17T13:59:00.000Z",
-      "u": "2026-12-05T17:55:18.734Z",
+      "u": "2026-12-06T17:49:52.721Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -4086,7 +4086,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/973/233",
       "rom": "",
       "firstSeen": "2026-12-04T17:54:23.882Z",
-      "lastSeen": "2026-12-05T17:55:18.734Z",
+      "lastSeen": "2026-12-06T17:49:52.721Z",
       "change": "ACTIVE"
     },
     {
@@ -4150,7 +4150,7 @@
       "c": "Water Authority Construction",
       "p": "2026-12-03T12:17:00.000Z",
       "d": "2026-12-17T14:15:00.000Z",
-      "u": "2026-12-05T17:55:18.734Z",
+      "u": "2026-12-06T17:49:52.721Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -4158,7 +4158,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/975/233",
       "rom": "",
       "firstSeen": "2026-12-04T17:54:23.882Z",
-      "lastSeen": "2026-12-05T17:55:18.734Z",
+      "lastSeen": "2026-12-06T17:49:52.721Z",
       "change": "ACTIVE"
     },
     {
@@ -4173,7 +4173,7 @@
       "c": "Water Authority Construction",
       "p": "2026-12-03T12:29:00.000Z",
       "d": "2026-12-17T14:30:00.000Z",
-      "u": "2026-12-05T17:55:18.734Z",
+      "u": "2026-12-06T17:49:52.721Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -4181,7 +4181,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/977/233",
       "rom": "",
       "firstSeen": "2026-12-04T17:54:23.882Z",
-      "lastSeen": "2026-12-05T17:55:18.734Z",
+      "lastSeen": "2026-12-06T17:49:52.721Z",
       "change": "ACTIVE"
     },
     {
@@ -5386,7 +5386,7 @@
       "c": "Water / Sewer Infrastructure",
       "p": "2026-12-02T07:00:00.000Z",
       "d": "2027-01-13T14:00:00.000Z",
-      "u": "2026-12-05T17:55:18.734Z",
+      "u": "2026-12-06T17:49:52.721Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -5394,7 +5394,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/971/233",
       "rom": "",
       "firstSeen": "2026-12-03T11:26:27.253Z",
-      "lastSeen": "2026-12-05T17:55:18.734Z",
+      "lastSeen": "2026-12-06T17:49:52.721Z",
       "change": "ACTIVE"
     },
     {
