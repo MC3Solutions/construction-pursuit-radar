@@ -5,7 +5,7 @@
   "meta": {
     "rawFederalMatches": 88,
     "rawSledMatches": 265,
-    "curatedSledRecords": 1,
+    "curatedSledRecords": 0,
     "rules": "Only active construction pursuits with usable source links are retained. Consulting-only, staffing, goods-only, maintenance-only/on-call noise and duplicates are excluded. ROMs are explicit published estimates/magnitudes only; IDIQ/MACC ceilings and contract capacities are excluded.",
     "rawSearchCounts": {
       "federalTargetStatesNaics": 88,
@@ -235,22 +235,5 @@
       "rom": "$250K - $500K"
     }
   ],
-  "records": [
-    {
-      "state": "MD",
-      "s": "BPM058019",
-      "n": "Cheltenham Veterans Cemetery Replace Entrance and Exit Roadway",
-      "d": "2026-12-08T05:00:00Z",
-      "p": "2026-08-10T17:34:56Z",
-      "l": "Maryland",
-      "scope": "Roadway Replacement",
-      "c": "Road Construction",
-      "r": "https://emma.maryland.gov/page.aspx/en/bpm/process_manage_extranet/93969",
-      "type": "State / Local",
-      "set": "State / Local",
-      "approx": true,
-      "rom": "",
-      "u": "2026-09-11T12:18:00Z"
-    }
-  ]
+  "records": []
 }
