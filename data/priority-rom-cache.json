@@ -22,9 +22,9 @@
       "checkedAt": "2026-10-23T16:21:01.834Z"
     },
     "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open": {
-      "stamp": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open|2027-12-30T21:00:00.000Z|VCCS 2026-2027 Small Purchase Procurement for AE S...",
+      "stamp": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open|2031-07-31T20:00:00.000Z|ARCHITECTURE/ENGINEERING PROFESSIONAL SERVICES FOR...",
       "rom": "",
-      "checkedAt": "2026-12-11T02:34:28.881Z"
+      "checkedAt": "2026-12-12T02:25:40.417Z"
     },
     "https://evp.nc.gov/solicitations/details/?id=91f6e742-2276-f111-ab0d-001dd803db57": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=91f6e742-2276-f111-ab0d-001dd803db57|2027-02-23T18:00:00.000Z|RFP 16-2214810333 2026 Neuse 03020201 Warm Stream, Riparian Wetland, Riparian Buffer and Nutrient Offset-Phosphorus Full Delivery Projects",
@@ -83,11 +83,6 @@
     },
     "https://evp.nc.gov/solicitations/details/?id=96edb2d5-2ad9-f111-a05a-001dd80072e8": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=96edb2d5-2ad9-f111-a05a-001dd80072e8|2026-12-21T18:00:00.000Z|RFP 07-2025-IT011 Program Broker and Administrator for Voluntary Supplemental Benefits for NC Retirees and Benefit Recipients",
-      "rom": "",
-      "checkedAt": "2026-11-06T16:48:35.218Z"
-    },
-    "https://evp.nc.gov/solicitations/details/?id=0467f39d-f3d9-f111-a05a-001dd80072e8": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=0467f39d-f3d9-f111-a05a-001dd80072e8|2026-12-11T19:00:00.000Z|Conference Center AV Refresh Phase 2",
       "rom": "",
       "checkedAt": "2026-11-06T16:48:35.218Z"
     },
@@ -161,11 +156,6 @@
       "rom": "",
       "checkedAt": "2026-11-12T17:36:43.522Z"
     },
-    "https://evp.nc.gov/solicitations/details/?id=53f7834a-7fdf-f111-84ea-001dd80bcb64": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=53f7834a-7fdf-f111-84ea-001dd80bcb64|2026-12-11T21:00:00.000Z|Chatham County Justice Center and Historic Courthouse Security Camera and Network Cabling Modernization",
-      "rom": "",
-      "checkedAt": "2026-11-13T17:16:06.216Z"
-    },
     "https://www.westernvawater.org/Home/Components/RFP/RFP/969/233": {
       "stamp": "https://www.westernvawater.org/Home/Components/RFP/RFP/969/233|2026-12-15T13:59:00.000Z|Western Virginia Water Authority opportunity",
       "rom": "",
@@ -229,5 +219,5 @@
       "error": "HTTP 403"
     }
   },
-  "generatedAt": "2026-12-11T02:34:28.881Z"
+  "generatedAt": "2026-12-12T02:25:40.417Z"
 }
