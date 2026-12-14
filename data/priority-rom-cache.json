@@ -22,9 +22,9 @@
       "checkedAt": "2026-10-23T16:21:01.834Z"
     },
     "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open": {
-      "stamp": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open|2030-08-06T18:00:00.000Z|RFP No 100313-FY26-22 Snow and Ice Removal Service...",
+      "stamp": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open|2031-07-31T20:00:00.000Z|ARCHITECTURE/ENGINEERING PROFESSIONAL SERVICES FOR...",
       "rom": "",
-      "checkedAt": "2026-12-13T01:07:37.306Z"
+      "checkedAt": "2026-12-14T00:48:23.106Z"
     },
     "https://evp.nc.gov/solicitations/details/?id=91f6e742-2276-f111-ab0d-001dd803db57": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=91f6e742-2276-f111-ab0d-001dd803db57|2027-02-23T18:00:00.000Z|RFP 16-2214810333 2026 Neuse 03020201 Warm Stream, Riparian Wetland, Riparian Buffer and Nutrient Offset-Phosphorus Full Delivery Projects",
@@ -219,5 +219,5 @@
       "error": "HTTP 403"
     }
   },
-  "generatedAt": "2026-12-13T01:07:37.306Z"
+  "generatedAt": "2026-12-14T00:48:23.106Z"
 }

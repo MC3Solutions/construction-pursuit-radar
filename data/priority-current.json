@@ -1,30 +1,6 @@
 {
-  "generatedAt": "2026-12-13T01:07:38.002Z",
+  "generatedAt": "2026-12-14T00:48:23.989Z",
   "records": [
-    {
-      "source": "EVA",
-      "sourceLabel": "Virginia eVA",
-      "s": "RFP 129927",
-      "n": "27-0030 Conceptual Phase PPEA Proposals Renwick Co...",
-      "type": "RFP",
-      "t": "RFP",
-      "set": "State / Local",
-      "p": "2026-11-13T17:10:34.088Z",
-      "d": "2026-12-13T20:00:00.000Z",
-      "u": "2026-11-13T17:10:34.088Z",
-      "state": "VA",
-      "l": "City of Fredericksburg -Fredericksburg, VA",
-      "c": "Construction",
-      "scope": "Non-Prof Serv",
-      "r": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open",
-      "x": 37.6,
-      "y": -78.6,
-      "approx": true,
-      "description": "The City of Fredericksburg is issuing this Request for Proposals (RFP) to solicit Conceptual Phase PPEA proposals from qualified developers for the adaptive reuse of the Renwick Complex.",
-      "firstSeen": "2026-10-23T16:17:35.910Z",
-      "lastSeen": "2026-11-13T17:10:34.088Z",
-      "change": "ACTIVE"
-    },
     {
       "source": "EVA",
       "sourceLabel": "Virginia eVA",
@@ -376,7 +352,7 @@
       "c": "Water Authority Construction",
       "p": "2026-11-13T08:11:00.000Z",
       "d": "2026-12-15T13:59:00.000Z",
-      "u": "2026-12-13T01:06:30.179Z",
+      "u": "2026-12-14T00:48:14.291Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -384,7 +360,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/969/233",
       "rom": "",
       "firstSeen": "2026-11-13T17:10:27.516Z",
-      "lastSeen": "2026-12-13T01:06:30.179Z",
+      "lastSeen": "2026-12-14T00:48:14.291Z",
       "change": "ACTIVE"
     },
     {
@@ -1894,7 +1870,7 @@
       "c": "Water Authority Construction",
       "p": "2026-12-03T11:31:00.000Z",
       "d": "2026-12-17T13:59:00.000Z",
-      "u": "2026-12-13T01:06:30.179Z",
+      "u": "2026-12-14T00:48:14.291Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -1902,7 +1878,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/973/233",
       "rom": "",
       "firstSeen": "2026-12-04T17:54:23.882Z",
-      "lastSeen": "2026-12-13T01:06:30.179Z",
+      "lastSeen": "2026-12-14T00:48:14.291Z",
       "change": "ACTIVE"
     },
     {
@@ -1966,7 +1942,7 @@
       "c": "Water Authority Construction",
       "p": "2026-12-07T07:00:00.000Z",
       "d": "2026-12-17T14:00:00.000Z",
-      "u": "2026-12-13T01:06:30.179Z",
+      "u": "2026-12-14T00:48:14.291Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -1974,7 +1950,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/979/233",
       "rom": "",
       "firstSeen": "2026-12-07T22:47:29.930Z",
-      "lastSeen": "2026-12-13T01:06:30.179Z",
+      "lastSeen": "2026-12-14T00:48:14.291Z",
       "change": "ACTIVE"
     },
     {
@@ -1989,7 +1965,7 @@
       "c": "Water Authority Construction",
       "p": "2026-12-03T12:17:00.000Z",
       "d": "2026-12-17T14:15:00.000Z",
-      "u": "2026-12-13T01:06:30.179Z",
+      "u": "2026-12-14T00:48:14.291Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -1997,7 +1973,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/975/233",
       "rom": "",
       "firstSeen": "2026-12-04T17:54:23.882Z",
-      "lastSeen": "2026-12-13T01:06:30.179Z",
+      "lastSeen": "2026-12-14T00:48:14.291Z",
       "change": "ACTIVE"
     },
     {
@@ -2012,7 +1988,7 @@
       "c": "Water Authority Construction",
       "p": "2026-12-03T12:29:00.000Z",
       "d": "2026-12-17T14:30:00.000Z",
-      "u": "2026-12-13T01:06:30.179Z",
+      "u": "2026-12-14T00:48:14.291Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -2020,7 +1996,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/977/233",
       "rom": "",
       "firstSeen": "2026-12-04T17:54:23.882Z",
-      "lastSeen": "2026-12-13T01:06:30.179Z",
+      "lastSeen": "2026-12-14T00:48:14.291Z",
       "change": "ACTIVE"
     },
     {
@@ -3225,7 +3201,7 @@
       "c": "Water / Sewer Infrastructure",
       "p": "2026-12-02T07:00:00.000Z",
       "d": "2027-01-13T14:00:00.000Z",
-      "u": "2026-12-13T01:06:30.179Z",
+      "u": "2026-12-14T00:48:14.291Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -3233,7 +3209,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/971/233",
       "rom": "",
       "firstSeen": "2026-12-03T11:26:27.253Z",
-      "lastSeen": "2026-12-13T01:06:30.179Z",
+      "lastSeen": "2026-12-14T00:48:14.291Z",
       "change": "ACTIVE"
     },
     {

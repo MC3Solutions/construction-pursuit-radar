@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T01:07:38.002Z",
-  "total": 7498,
+  "generatedAt": "2026-12-14T00:48:23.989Z",
+  "total": 7375,
   "sources": {
     "EVA": {
       "label": "Virginia eVA",
@@ -46,7 +46,7 @@
       "label": "Western Virginia Water Authority",
       "status": "OK",
       "count": 6,
-      "checkedAt": "2026-12-13T01:06:30.179Z",
+      "checkedAt": "2026-12-14T00:48:14.291Z",
       "message": "6 active construction invitations parsed from the WVWA public bid portal.",
       "stale": false
     },
@@ -150,22 +150,22 @@
     "FED": {
       "label": "Federal / SAM.gov",
       "status": "OK",
-      "count": 6664,
-      "checkedAt": "2026-12-13T01:07:38.002Z",
-      "message": "Live SAM.gov Opportunities API snapshot: 6664 active deduplicated construction pursuits. 1690/6664 federal pins have ZIP/city or source coordinates. Published ROMs: 56.",
+      "count": 6541,
+      "checkedAt": "2026-12-14T00:48:23.989Z",
+      "message": "Live SAM.gov Opportunities API snapshot: 6541 active deduplicated construction pursuits. 1687/6541 federal pins have ZIP/city or source coordinates. Published ROMs: 56.",
       "stale": false
     },
     "GOVTRIBE": {
       "label": "GovTribe Supplemental",
       "status": "OK",
       "count": 0,
-      "checkedAt": "2026-12-13T01:07:38.002Z",
+      "checkedAt": "2026-12-14T00:48:23.989Z",
       "stale": false,
       "message": "GovTribe snapshot contributed 0 net-new construction pursuit(s), skipped 0 duplicate(s), and filled 0 missing federal ROM(s). SAM.gov remains authoritative for matched federal notices."
     }
   },
   "priorityRom": {
-    "checkedAt": "2026-12-13T01:07:38.002Z",
+    "checkedAt": "2026-12-14T00:48:23.989Z",
     "populated": 0,
     "message": "0 active state/local or GovTribe supplemental pursuit(s) currently contain a published ROM/estimate."
   },
