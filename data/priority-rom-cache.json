@@ -22,9 +22,9 @@
       "checkedAt": "2026-10-23T16:21:01.834Z"
     },
     "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open": {
-      "stamp": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open|2031-07-31T20:00:00.000Z|ARCHITECTURE/ENGINEERING PROFESSIONAL SERVICES FOR...",
+      "stamp": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open|2027-01-14T18:00:00.000Z|Nature's Crossing Technology Center Elevated Water...",
       "rom": "",
-      "checkedAt": "2026-12-14T00:48:23.106Z"
+      "checkedAt": "2026-12-15T06:33:44.500Z"
     },
     "https://evp.nc.gov/solicitations/details/?id=91f6e742-2276-f111-ab0d-001dd803db57": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=91f6e742-2276-f111-ab0d-001dd803db57|2027-02-23T18:00:00.000Z|RFP 16-2214810333 2026 Neuse 03020201 Warm Stream, Riparian Wetland, Riparian Buffer and Nutrient Offset-Phosphorus Full Delivery Projects",
@@ -56,11 +56,6 @@
       "rom": "",
       "checkedAt": "2026-10-23T16:21:01.834Z"
     },
-    "https://evp.nc.gov/solicitations/details/?id=afc928b2-33d1-f111-a05c-001dd80db495": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=afc928b2-33d1-f111-a05c-001dd80db495|2026-12-14T18:00:00.000Z|RFP# 2027-0021 - Insurance Broker Services",
-      "rom": "",
-      "checkedAt": "2026-10-27T15:23:15.636Z"
-    },
     "https://evp.nc.gov/solicitations/details/?id=9507a308-28d2-f111-a05a-001dd80072e8": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=9507a308-28d2-f111-a05a-001dd80072e8|2026-12-17T18:00:00.000Z|IFB- WBJ Transportation Services- BID DUE 12.17.26",
       "rom": "",
@@ -91,11 +86,6 @@
       "rom": "",
       "checkedAt": "2026-11-06T16:48:35.218Z"
     },
-    "https://evp.nc.gov/solicitations/details/?id=2f73ddb8-51d9-f111-a05c-001dd803db57": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=2f73ddb8-51d9-f111-a05c-001dd803db57|2026-12-14T20:00:00.000Z|RFP #27-22-DSS SECURITY OFFICER SERVICES",
-      "rom": "",
-      "checkedAt": "2026-11-06T16:48:35.218Z"
-    },
     "https://evp.nc.gov/solicitations/details/?id=55d42fb3-0bda-f111-a05a-001dd80072e8": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=55d42fb3-0bda-f111-a05a-001dd80072e8|2026-12-15T18:00:00.000Z|DAC CE Modular Homes Certification Inspections",
       "rom": "",
@@ -113,11 +103,6 @@
     },
     "https://evp.nc.gov/solicitations/details/?id=15a8450c-4fdc-f111-84ea-001dd80db495": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=15a8450c-4fdc-f111-84ea-001dd80db495|2027-01-05T18:00:00.000Z|IT Sourcing Event DEQ AI Permitting Pilot",
-      "rom": "",
-      "checkedAt": "2026-11-09T19:49:32.078Z"
-    },
-    "https://evp.nc.gov/solicitations/details/?id=a2ad7127-45dc-f111-84e8-001dd80fedb8": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=a2ad7127-45dc-f111-84e8-001dd80fedb8|2026-12-14T19:00:00.000Z|Academic Scheduling and Curriculum Management Platform",
       "rom": "",
       "checkedAt": "2026-11-09T19:49:32.078Z"
     },
@@ -217,7 +202,13 @@
       "rom": "",
       "checkedAt": "2026-12-07T22:47:44.821Z",
       "error": "HTTP 403"
+    },
+    "https://www.westernvawater.org/Home/Components/RFP/RFP/965/233": {
+      "stamp": "https://www.westernvawater.org/Home/Components/RFP/RFP/965/233|2026-12-15T14:00:00.000Z|GRIT/TRASH AND GREASE DUMPSTER REMOVAL/DISPOSAL SERVICES",
+      "rom": "",
+      "checkedAt": "2026-12-15T06:33:44.500Z",
+      "error": "HTTP 403"
     }
   },
-  "generatedAt": "2026-12-14T00:48:23.106Z"
+  "generatedAt": "2026-12-15T06:33:44.500Z"
 }
