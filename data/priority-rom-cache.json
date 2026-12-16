@@ -22,9 +22,9 @@
       "checkedAt": "2026-10-23T16:21:01.834Z"
     },
     "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open": {
-      "stamp": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open|2031-07-31T20:00:00.000Z|ARCHITECTURE/ENGINEERING PROFESSIONAL SERVICES FOR...",
+      "stamp": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open|2030-08-06T18:00:00.000Z|RFP No 100313-FY26-22 Snow and Ice Removal Service...",
       "rom": "",
-      "checkedAt": "2026-12-16T04:17:05.638Z"
+      "checkedAt": "2026-12-16T19:26:03.999Z"
     },
     "https://evp.nc.gov/solicitations/details/?id=91f6e742-2276-f111-ab0d-001dd803db57": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=91f6e742-2276-f111-ab0d-001dd803db57|2027-02-23T18:00:00.000Z|RFP 16-2214810333 2026 Neuse 03020201 Warm Stream, Riparian Wetland, Riparian Buffer and Nutrient Offset-Phosphorus Full Delivery Projects",
@@ -73,11 +73,6 @@
     },
     "https://evp.nc.gov/solicitations/details/?id=96edb2d5-2ad9-f111-a05a-001dd80072e8": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=96edb2d5-2ad9-f111-a05a-001dd80072e8|2026-12-21T18:00:00.000Z|RFP 07-2025-IT011 Program Broker and Administrator for Voluntary Supplemental Benefits for NC Retirees and Benefit Recipients",
-      "rom": "",
-      "checkedAt": "2026-11-06T16:48:35.218Z"
-    },
-    "https://evp.nc.gov/solicitations/details/?id=febf773e-41d9-f111-a05c-001dd80d92a5": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=febf773e-41d9-f111-a05c-001dd80d92a5|2026-12-16T19:00:00.000Z|Construction of Advanced Manufacturing & Applied Technologies Training Center- Vance-Granville Community College",
       "rom": "",
       "checkedAt": "2026-11-06T16:48:35.218Z"
     },
@@ -168,5 +163,5 @@
       "error": "HTTP 403"
     }
   },
-  "generatedAt": "2026-12-16T04:17:05.638Z"
+  "generatedAt": "2026-12-16T19:26:03.999Z"
 }
