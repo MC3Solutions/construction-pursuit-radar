@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T19:26:04.911Z",
-  "total": 8161,
+  "generatedAt": "2026-12-17T15:46:59.359Z",
+  "total": 8401,
   "sources": {
     "EVA": {
       "label": "Virginia eVA",
@@ -45,9 +45,9 @@
     "WVWA": {
       "label": "Western Virginia Water Authority",
       "status": "OK",
-      "count": 5,
-      "checkedAt": "2026-12-16T19:25:51.007Z",
-      "message": "5 active construction invitations parsed from the WVWA public bid portal.",
+      "count": 1,
+      "checkedAt": "2026-12-17T15:46:42.829Z",
+      "message": "1 active construction invitations parsed from the WVWA public bid portal.",
       "stale": false
     },
     "VDOT": {
@@ -150,22 +150,22 @@
     "FED": {
       "label": "Federal / SAM.gov",
       "status": "OK",
-      "count": 7328,
-      "checkedAt": "2026-12-16T19:26:04.911Z",
-      "message": "Live SAM.gov Opportunities API snapshot: 7328 active deduplicated construction pursuits. 1786/7328 federal pins have ZIP/city or source coordinates. Published ROMs: 50.",
+      "count": 7572,
+      "checkedAt": "2026-12-17T15:46:59.359Z",
+      "message": "Live SAM.gov Opportunities API snapshot: 7572 active deduplicated construction pursuits. 1751/7572 federal pins have ZIP/city or source coordinates. Published ROMs: 52.",
       "stale": false
     },
     "GOVTRIBE": {
       "label": "GovTribe Supplemental",
       "status": "OK",
       "count": 0,
-      "checkedAt": "2026-12-16T19:26:04.911Z",
+      "checkedAt": "2026-12-17T15:46:59.359Z",
       "stale": false,
       "message": "GovTribe snapshot contributed 0 net-new construction pursuit(s), skipped 0 duplicate(s), and filled 0 missing federal ROM(s). SAM.gov remains authoritative for matched federal notices."
     }
   },
   "priorityRom": {
-    "checkedAt": "2026-12-16T19:26:04.911Z",
+    "checkedAt": "2026-12-17T15:46:59.359Z",
     "populated": 0,
     "message": "0 active state/local or GovTribe supplemental pursuit(s) currently contain a published ROM/estimate."
   },
@@ -177,6 +177,6 @@
     "duplicatesSkipped": 0,
     "expiredSkipped": 0,
     "federalRomAdded": 0,
-    "totalRom": 50
+    "totalRom": 52
   }
 }
