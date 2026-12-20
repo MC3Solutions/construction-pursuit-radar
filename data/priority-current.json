@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:57:45.654Z",
+  "generatedAt": "2026-12-20T15:13:09.747Z",
   "records": [
     {
       "source": "NCEVP",
@@ -621,7 +621,7 @@
       "c": "Water / Sewer Infrastructure",
       "p": "2026-12-02T07:00:00.000Z",
       "d": "2027-01-13T14:00:00.000Z",
-      "u": "2026-12-19T14:57:36.936Z",
+      "u": "2026-12-20T15:13:04.966Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -629,7 +629,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/971/233",
       "rom": "",
       "firstSeen": "2026-12-03T11:26:27.253Z",
-      "lastSeen": "2026-12-19T14:57:36.936Z",
+      "lastSeen": "2026-12-20T15:13:04.966Z",
       "change": "ACTIVE"
     },
     {
