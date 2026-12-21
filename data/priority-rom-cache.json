@@ -12,9 +12,9 @@
       "checkedAt": "2026-10-21T14:35:43.311Z"
     },
     "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open": {
-      "stamp": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open|2027-02-19T04:00:00.000Z|*NOTICE ONLY* 2026-2027 M7B Snow Removal Services ...",
+      "stamp": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open|2031-07-31T20:00:00.000Z|ARCHITECTURE/ENGINEERING PROFESSIONAL SERVICES FOR...",
       "rom": "",
-      "checkedAt": "2026-12-20T15:13:09.390Z"
+      "checkedAt": "2026-12-21T18:53:14.064Z"
     },
     "https://evp.nc.gov/solicitations/details/?id=91f6e742-2276-f111-ab0d-001dd803db57": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=91f6e742-2276-f111-ab0d-001dd803db57|2027-02-23T18:00:00.000Z|RFP 16-2214810333 2026 Neuse 03020201 Warm Stream, Riparian Wetland, Riparian Buffer and Nutrient Offset-Phosphorus Full Delivery Projects",
@@ -50,11 +50,6 @@
       "stamp": "https://evp.nc.gov/solicitations/details/?id=46fea6e3-ced6-f111-a05a-001dd80fedb8|2027-01-12T18:00:00.000Z|North Carolina Department of Natural and Cultural Resources",
       "rom": "",
       "checkedAt": "2026-11-02T19:30:47.393Z"
-    },
-    "https://evp.nc.gov/solicitations/details/?id=96edb2d5-2ad9-f111-a05a-001dd80072e8": {
-      "stamp": "https://evp.nc.gov/solicitations/details/?id=96edb2d5-2ad9-f111-a05a-001dd80072e8|2026-12-21T18:00:00.000Z|RFP 07-2025-IT011 Program Broker and Administrator for Voluntary Supplemental Benefits for NC Retirees and Benefit Recipients",
-      "rom": "",
-      "checkedAt": "2026-11-06T16:48:35.218Z"
     },
     "https://evp.nc.gov/solicitations/details/?id=15a8450c-4fdc-f111-84ea-001dd80db495": {
       "stamp": "https://evp.nc.gov/solicitations/details/?id=15a8450c-4fdc-f111-84ea-001dd80db495|2027-01-05T18:00:00.000Z|IT Sourcing Event DEQ AI Permitting Pilot",
@@ -98,5 +93,5 @@
       "error": "HTTP 403"
     }
   },
-  "generatedAt": "2026-12-20T15:13:09.390Z"
+  "generatedAt": "2026-12-21T18:53:14.064Z"
 }
