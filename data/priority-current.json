@@ -1,30 +1,6 @@
 {
-  "generatedAt": "2026-12-23T16:32:44.622Z",
+  "generatedAt": "2026-12-24T16:31:14.083Z",
   "records": [
-    {
-      "source": "EVA",
-      "sourceLabel": "Virginia eVA",
-      "s": "PPEA 129080",
-      "n": "Town of Orange Water Treatment Plant Chemical Feed...",
-      "type": "PPEA",
-      "t": "PPEA",
-      "set": "State / Local",
-      "p": "2026-11-13T17:10:34.088Z",
-      "d": "2026-12-23T19:00:00.000Z",
-      "u": "2026-11-13T17:10:34.088Z",
-      "state": "VA",
-      "l": "Town of Orange -Town of Orange",
-      "c": "Construction",
-      "scope": "Construction",
-      "r": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open",
-      "x": 37.6,
-      "y": -78.6,
-      "approx": true,
-      "description": "The Town of Orange has received and accepted for publication and conceptual phase consideration an unsolicited proposal under the provisions of the Public-Private Education Facilities and Infrastructure Act of 2002 (PPEA) and the Town of Orange's Guidelines for Public-Private Education Facilities and Infrastructure Act 2002 (Guidelines). For complete information see the attachments or visit our website https://www.townoforangeva.gov/183/Procurement",
-      "firstSeen": "2026-09-26T13:44:44.199Z",
-      "lastSeen": "2026-11-13T17:10:34.088Z",
-      "change": "ACTIVE"
-    },
     {
       "source": "EVA",
       "sourceLabel": "Virginia eVA",
@@ -476,7 +452,7 @@
       "c": "Water / Sewer Infrastructure",
       "p": "2026-12-02T07:00:00.000Z",
       "d": "2027-01-13T14:00:00.000Z",
-      "u": "2026-12-23T16:32:39.844Z",
+      "u": "2026-12-24T16:26:07.783Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -484,7 +460,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/971/233",
       "rom": "",
       "firstSeen": "2026-12-03T11:26:27.253Z",
-      "lastSeen": "2026-12-23T16:32:39.844Z",
+      "lastSeen": "2026-12-24T16:26:07.783Z",
       "change": "ACTIVE"
     },
     {
