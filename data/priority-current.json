@@ -1,30 +1,6 @@
 {
-  "generatedAt": "2026-12-27T16:05:07.720Z",
+  "generatedAt": "2026-12-28T19:58:52.585Z",
   "records": [
-    {
-      "source": "EVA",
-      "sourceLabel": "Virginia eVA",
-      "s": "PPEA 131259",
-      "n": "26-065 PPEA Recreational Tennis and Pickleball Cou...",
-      "type": "PPEA",
-      "t": "PPEA",
-      "set": "State / Local",
-      "p": "2026-11-13T17:10:34.088Z",
-      "d": "2026-12-28T16:00:00.000Z",
-      "u": "2026-11-13T17:10:34.088Z",
-      "state": "VA",
-      "l": "Botetourt County -Greenfield Park, Daleville, VA 24083",
-      "c": "Construction",
-      "scope": "PPEA/PPTA",
-      "r": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp?status=Open",
-      "x": 37.6,
-      "y": -78.6,
-      "approx": true,
-      "description": "Botetourt County has received and accepted, for publication and conceptual-phase consideration, an unsolicited proposal to develop planned tennis and pickleball courts under the PPEA. The proposed qualifying project is the design and construction of two (2) regulation tennis courts and four (4) regulation pickleball courts.Proposals shall comply with the Countyâs Guidelines for Implementation of the Public-Private Educational Facilities and Infrastructure Act of 2002, available on the Countyâs website.Electronic submissions are available on our eProcurement site, https://botetourtva.bonfirehub.com/portal/?tab=openOpportunities.",
-      "firstSeen": "2026-11-06T16:44:16.089Z",
-      "lastSeen": "2026-11-13T17:10:34.088Z",
-      "change": "ACTIVE"
-    },
     {
       "source": "EVA",
       "sourceLabel": "Virginia eVA",
@@ -452,7 +428,7 @@
       "c": "Water / Sewer Infrastructure",
       "p": "2026-12-02T07:00:00.000Z",
       "d": "2027-01-13T14:00:00.000Z",
-      "u": "2026-12-27T16:05:01.788Z",
+      "u": "2026-12-28T19:58:46.524Z",
       "l": "Roanoke, VA",
       "x": 37.27097,
       "y": -79.94143,
@@ -460,7 +436,7 @@
       "r": "https://www.westernvawater.org/Home/Components/RFP/RFP/971/233",
       "rom": "",
       "firstSeen": "2026-12-03T11:26:27.253Z",
-      "lastSeen": "2026-12-27T16:05:01.788Z",
+      "lastSeen": "2026-12-28T19:58:46.524Z",
       "change": "ACTIVE"
     },
     {
